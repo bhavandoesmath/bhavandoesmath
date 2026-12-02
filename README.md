@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/figures-dark.svg">
-  <img src="assets/figures-light.svg" alt="Three figures: the image of the unit circle under a linear map, the chord-and-tangent group law on an elliptic curve, and Black–Scholes call values converging to the option payoff." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="figures-dark.svg">
+  <img src="figures-light.svg" alt="Three figures: the image of the unit circle under a linear map, the chord-and-tangent group law on an elliptic curve, and Black–Scholes call values converging to the option payoff." width="100%">
 </picture>
 
 # Bhavanjot Singh
