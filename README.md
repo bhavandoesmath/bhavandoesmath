@@ -1,35 +1,26 @@
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/discipline-visual-dark.svg">
-  <img align="right" width="390" alt="Mathematical curve, cryptographic lattice, and stochastic time series" src="assets/discipline-visual-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/figures-dark.svg">
+  <img src="assets/figures-light.svg" alt="Three figures: the image of the unit circle under a linear map, the chord-and-tangent group law on an elliptic curve, and Black–Scholes call values converging to the option payoff." width="100%">
 </picture>
 
-# Bhavanjot
+# <Full Name>
 
-**Computer Science undergraduate** · Mathematics, computation, and systems
+Undergraduate in `<Programme>` at `<University>`. My interests are mathematics, cryptography and quantitative finance, particularly where algebra and probability meet.
 
-I am interested in the mathematical ideas behind computing and in turning them into reliable software. My current work is centred on scientific computing; I am also developing foundations in probability, cryptography, and quantitative finance.
+[Portfolio](https://bhavanmath.github.io) · [Email](mailto:YOUR_EMAIL@example.com) · [LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN)
 
-## Current work
+### Currently
 
-**Computational Vector Calculus Engine (CVCE)**  
-A computational mathematics engine focused on vector calculus and numerical methods, developed with an emphasis on mathematical correctness and numerical reliability. [Repository](<ADD_CVCE_REPOSITORY_URL>)
+- Working through MIT 6.041, *Probabilistic Systems Analysis*, with quantitative finance in mind.
+- Learning C++ from first principles.
+- `<Current cryptography reading or project>`
 
-## Selected work
+### Selected work
 
-- **Upcycling Optimization System** — mathematical modelling of protein yield and production cost. [Repository](<ADD_UPCYCLING_REPOSITORY_URL>)
-- **3D Vector Library** — a Python implementation of core vector operations. [Repository](<ADD_VECTOR_LIBRARY_REPOSITORY_URL>)
+- **[Portfolio](https://bhavanmath.github.io)**: a personal site on mathematics, science and computing.
+- **[`<notes-repo>`](https://github.com/bhavanmath/NOTES_REPO)**: typeset lecture notes in LaTeX.
+- **[`<project-repo>`](https://github.com/bhavanmath/PROJECT_REPO)**: `<one-line description>`.
 
-## Areas of interest
+### Tools
 
-Numerical analysis · Scientific computing · Probability · Cryptography · Stochastic modelling · Quantitative finance
-
-## Tools
-
-`C` · `C++` · `Python` · `Git` · `LaTeX`
-
-[Portfolio](https://bhavanmath.github.io) · [GitHub](https://github.com/bhavanmath)
-
----
-
-<sub>Building carefully. Learning from first principles.</sub>
+C++ · JavaScript · HTML/CSS · LaTeX · Git
