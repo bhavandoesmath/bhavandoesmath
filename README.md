@@ -3,9 +3,9 @@
   <img src="assets/figures-light.svg" alt="Three figures: the image of the unit circle under a linear map, the chord-and-tangent group law on an elliptic curve, and Black–Scholes call values converging to the option payoff." width="100%">
 </picture>
 
-# <Full Name>
+# Bhavanjot Singh
 
-Undergraduate in `<Programme>` at `<University>`. My interests are mathematics, cryptography and quantitative finance, particularly where algebra and probability meet.
+Undergraduate in `B.Tech` at `IITS`. My interests are mathematics, cryptography and quantitative finance, particularly where algebra and probability meet.
 
 [Portfolio](https://bhavanmath.github.io) · [Email](mailto:YOUR_EMAIL@example.com) · [LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN)
 
